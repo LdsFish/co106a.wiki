@@ -5,3 +5,5 @@ https://www.coursera.org/learn/build-a-computer/home/welcome
 
 終端機開啟模擬  
 ./HardwareSimulator.sh  
+
+把projects拉進visual studio code
