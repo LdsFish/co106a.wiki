@@ -19,3 +19,5 @@ vb修改co106a裡面的not
 git add -A  
 git commit -m "finish Not.hdl"  
 git push origin master
+
+運用De Morgan's laws解題
