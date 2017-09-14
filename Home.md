@@ -10,3 +10,6 @@ https://www.coursera.org/learn/build-a-computer/home/welcome
 
 homework  
 https://github.com/cccnqu/co106a/wiki/homework.md
+
+操作方法  
+https://github.com/cccnqu/co106a/wiki/background.md
