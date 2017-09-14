@@ -23,4 +23,4 @@ git push origin master
 運用De Morgan's laws解題  
 https://market.cloud.edu.tw/content/vocation/control/tp_nh/logic/ch6/p3.htm
 
-畫卡諾圖
+畫卡諾圖解題
