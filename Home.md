@@ -7,3 +7,6 @@ https://www.coursera.org/learn/build-a-computer/home/welcome
 ./HardwareSimulator.sh  
 
 把projects拉進visual studio code
+
+homework  
+https://github.com/cccnqu/co106a/wiki/homework.md
