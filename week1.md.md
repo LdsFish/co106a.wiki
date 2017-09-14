@@ -1,3 +1,5 @@
+終端機開啟模擬  
+./HardwareSimulator.sh  
 file>>load script>>執行not>>修正錯誤  
 利用visual studio code修改not    
 CHIP Not {
