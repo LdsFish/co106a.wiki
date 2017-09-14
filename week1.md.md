@@ -21,7 +21,7 @@ git commit -m "finish Not.hdl"
 git push origin master
 
 #課堂trouble  
-git push 回去失敗(permission denied)
+git push 回去失敗(permission denied)  
 解決方案：https://github.com/cccnqu/co106a/issues/2
 
 運用De Morgan's laws解題  
