@@ -12,8 +12,8 @@ CHIP Not {
 }  
 再從模擬器執行一次>>success
 
-git clone https://github.com/LdsFish/co106a.git
-再修改這裡面的not
-git add -A
-git commit -m "finish Not.hdl"
+git clone https://github.com/LdsFish/co106a.git  
+再修改這裡面的not  
+git add -A  
+git commit -m "finish Not.hdl"  
 git push origin master
