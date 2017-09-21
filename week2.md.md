@@ -6,4 +6,6 @@ https://github.com/cccnqu/co106a/wiki/homework.md
 
 2補數
 
+cpu只運用加法，乘法是透過組合語言來架構
+
 做七段顯示器其中一根
