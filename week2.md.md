@@ -8,4 +8,6 @@ https://github.com/cccnqu/co106a/wiki/homework.md
 
 cpu只運用加法，乘法是透過組合語言來架構
 
+圖片連結使用
+
 做七段顯示器其中一根
