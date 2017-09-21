@@ -1,6 +1,9 @@
 習題提示：  
 https://www.slideshare.net/ccckmit/nand2tetris-79925285
 
+時程表：  
+https://github.com/cccnqu/co106a/wiki/homework.md
+
 2補數
 
 做七段顯示器其中一根
